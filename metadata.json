@@ -1,0 +1,5 @@
+{
+  "name": "BreatheSafe",
+  "description": "An air-pollution aware personal health monitoring and decision-support platform.",
+  "requestFramePermissions": ["geolocation"]
+}
