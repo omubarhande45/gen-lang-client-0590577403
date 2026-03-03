@@ -52,6 +52,7 @@ export default function App() {
 
   // User Profile state
   const [userProfile, setUserProfile] = React.useState({
+    name: 'John Doe',
     age: '25-34',
     condition: 'None',
     activity: 'Moderate'
